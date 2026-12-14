@@ -30,6 +30,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 .hdr.s{background:rgba(26,29,32,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding-top:calc(10px + env(safe-area-inset-top,0px));padding-bottom:10px;box-shadow:0 1px 0 rgba(255,255,255,.06)}
 .logo{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.28);transition:transform .6s var(--ease),box-shadow .3s}
 .logo:hover{transform:rotate(360deg) scale(1.06);box-shadow:0 0 0 1px rgba(255,255,255,.7)}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.bname{display:flex;flex-direction:column;line-height:1.15}
+.bname b{font-weight:500;font-size:17px;letter-spacing:-.01em;color:#fff;white-space:nowrap}
+.bname small{font-size:10px;letter-spacing:.18em;color:var(--mute);margin-top:3px;white-space:nowrap}
+@media(max-width:900px){.bname small{display:none}}
+@media(max-width:520px){.brand{gap:9px}.bname b{font-size:12px;line-height:1.1;white-space:normal;max-width:70px;font-weight:500}.nav a[href="#about"]{display:none}}
 .nav{display:flex;gap:clamp(18px,3vw,38px)}
 .nav a{position:relative;color:#ced4da;padding:6px 0;transition:color .3s}
 .nav a::after{content:"";position:absolute;left:0;right:100%;bottom:0;height:1px;background:var(--paper);transition:right .4s var(--ease)}
@@ -230,7 +236,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 </head>
 <body>
 <header class="hdr" id="hdr">
-  <a href="#top" aria-label="Back to top"><img class="logo" src="logo.png" alt="Logo" width="44" height="44"></a>
+  <a class="brand" href="#top" aria-label="Thejani Dharmasena, back to top"><img class="logo" src="logo.png" alt="" width="44" height="44"><span class="bname"><b>Thejani Dharmasena</b><small class="k">UI/UX Designer</small></span></a>
   <nav class="nav k"><a href="#work">Work</a><a href="#about">About</a><a class="hide-sm" href="#experience">Experience</a><a href="#contact">Contact</a><a class="cv" id="cvbtn" href="#" target="_blank" rel="noopener" hidden>Download CV</a></nav>
 </header>
 
